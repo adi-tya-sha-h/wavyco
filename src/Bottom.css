@@ -1,0 +1,10 @@
+.bottom-nav{
+    display:flex;
+    position:fixed;
+    bottom:0;
+    width: min(400px, 90vw);
+    box-sizing:border-box;
+    background:white;
+    color:black;
+    justify-content:space-evenly;
+}
